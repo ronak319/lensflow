@@ -1,0 +1,28 @@
+/* LensFlow Base Styles */
+:root {
+    --primary: #000000;
+    --secondary: #ffffff;
+    --accent: #FFD700;
+    --gray: #f4f4f4;
+    --text: #333;
+    --transition: all 0.3s ease;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--secondary);
+    color: var(--text);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Add more global styles here */
